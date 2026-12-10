@@ -90,7 +90,7 @@ document.getElementById('booking-form').addEventListener('submit', event => {
   ].filter(Boolean).join('\n');
 
   // Demo behaviour: opens WhatsApp with the enquiry. Replace the number in this file with the salon's real number.
-  const whatsappNumber = '919876543210';
+  const whatsappNumber = '917989101399';
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
   document.getElementById('form-feedback').textContent = 'Your enquiry is ready. WhatsApp will open so you can send it to the salon.';
   window.open(whatsappUrl, '_blank', 'noopener');
